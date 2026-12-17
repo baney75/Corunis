@@ -1,5 +1,7 @@
 # Corunis
 
+Open-source, fully local organizational AI for teams, parishes, small businesses, and universities, answering strictly from internal documents with citations. **[Live site](https://baney75.github.io/Corunis/)** · [Specification](docs/SPEC.md) · [What works today](SUPPORTED.md)
+
 Formerly UniCerebrum. The name is Latin *cor* + *unus*, "of one heart" (Acts 4:32).
 
 Corunis is an open-source organizational brain for any group: a family, a parish, a small business, a class, a team, or a university. It is completely local, private, safe and secure: the AI runs on the group's own hardware, answers only from the group's own documents with citations, and its data never leaves the group.
