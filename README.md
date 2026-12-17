@@ -1,6 +1,13 @@
 # Corunis
 
-Open-source, fully local organizational AI for teams, parishes, small businesses, and universities, answering strictly from internal documents with citations. **[Live site](https://baney75.github.io/Corunis/)** · [Specification](docs/SPEC.md) · [What works today](SUPPORTED.md)
+Universities, parishes, and small teams want AI search over internal policies, grants, and documents without sending confidential or FERPA-covered records to external cloud APIs. Corunis is an open-source, fully local organizational brain and MCP server designed to answer strictly from internal documents with source citations and fail-closed access controls.
+
+| | |
+| --- | --- |
+| **Live site** | **[baney75.github.io/Corunis](https://baney75.github.io/Corunis/)** · [Specification](docs/SPEC.md) · [What works today](SUPPORTED.md) |
+| **Architecture** | Local-only Python MCP brain server (`bin/corunis-mcp`) + Local Studio plugin with role/space access controls, mandatory source citations, and explicit refusal when evidence is missing |
+| **Verification & speed** | Cross-platform CI (Linux, macOS, Windows) testing zero-network/zero-socket isolation and cross-role leak prevention across 3 roles and 3 spaces; checked-in benchmark indexes **50,000 passages** in **21.1 s** with **159.4 ms p95** search latency (keeper) and **94.9 ms p95** (member) under a 200 ms bar |
+| **Quick start** | `uv run pytest -q` and `tests/plugin/check.sh` (see [TESTING.md](TESTING.md) for current scope and golden-suite status) |
 
 Formerly UniCerebrum. The name is Latin *cor* + *unus*, "of one heart" (Acts 4:32).
 
